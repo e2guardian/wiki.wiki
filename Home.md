@@ -1,4 +1,4 @@
-# Welcome to the e2guardian wiki!
+# Welcome to the new version of the e2guardian wiki!
 
 <img src="http://e2guardian.org/cms/images/banners/logo-guardian.png" align="left" height="75px">
 E2guardian is a fork of Dansguardian Project with many improvements and bug fixes and an active development community.
