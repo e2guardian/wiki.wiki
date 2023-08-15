@@ -1,6 +1,6 @@
 # Overview
 
-E2Guardian is a modern fork of Dansguardian and as such it shares much of its configuration variables and settings. A lot of [good documentation already exists for Dansguardian](http://contentfilter.futuragts.com/wiki/doku.php?id=Main%20Index) that we invite users to take a look at. It may be or particular use to take a look at the [big picture installation guide](http://contentfilter.futuragts.com/wiki/doku.php?id=big-picture_installation_guide).That said that can be a lot to digest so a quick intro is provided below.
+E2Guardian is a modern fork of Dansguardian and as such it shares much of its configuration variables and settings. A lot of [good documentation already exists for Dansguardian](https://web.archive.org/web/20160406175815/http://contentfilter.futuragts.com/wiki/doku.php) that we invite users to take a look at.  That said that can be a lot to digest so a quick intro is provided below.
 
 ## Differences
 Similarities apart, **many options are migrated** from the main config file, _e2guardian.conf_, the the per group config file, _e2guardianfx.conf_ and of course references to _dansguardian_, including the name of the config files, have been replaced with _e2guardian_.
@@ -43,8 +43,7 @@ So for example if you were to visit a page containing the words "cussing", "lean
 
 The problem with phraselists is that of course you can find good words on bad sites and viceversa so it's not unusual to find things banned when they shouldn't or the opposite and that's where tuning comes in.
 
-For more information about phraselists and its syntax please take a look at the [DG's docs](http://contentfilter.futuragts.com/wiki/doku.php?id=phraselists)
-
+For more information about phraselists and its syntax please take a look at the [DG's docs](https://web.archive.org/web/20210314174741/http://contentfilter.futuragts.com/wiki/doku.php?id=phraselists)
 ## Basic E2G configuration
 The main configuration file for e2g is called e2guardian.conf. If you are running a simple filter with just one group on standard ports, there isn't actually anything to change in this file.
 
