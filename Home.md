@@ -9,10 +9,7 @@ If you need help please look through the pages and this wiki and if that doesn't
 
 * Built-in content scanner plugin system which includes AV scanning.
 * Can be configured to have multiple filter configurations to provide varying degrees of web filtering to different groups of users.
-* SSL Inspection (Version 3.1 Needed)
-* NTLM and persistent connection support.
-* Digest authentication support
-* Basic authentication support
+* SSL Inspection 
 * IP authentication support
 * DNS authentication support
 * Header analysis and manipulation - you can also manipulate cookies -
@@ -20,14 +17,12 @@ If you need help please look through the pages and this wiki and if that doesn't
 * Whitelist domains and urls
 * Blacklist domains and urls
 * Greylist domains and urls
-* Deny regular Expressions on urls, body content, and headers (also in greylist mode)
+* Deny regular Expressions on urls, body content, and headers 
 * URL regular expression replacement so you can for example force safe search in search engines
-* Deep URL scanning to spot URLs in URLs to for example block images in Google images
+* Deep URL scanning to spot URLs in URLs
 * Advanced advert blocking
 * Many performance improvements
 * Updates to handle all current web technology trends
-* Blanket SSL blocking so you can block SSL anonymous proxies (without using SSL Bump)
-* Limit POST size (upload)
 * Temporary bypass provides a “click to acknowledge” capability
 * Referer Exceptions Exceptions based on URL in referring url
 * Time Based Blocking
