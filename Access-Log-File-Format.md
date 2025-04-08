@@ -53,4 +53,4 @@ In v5.4 log formats 7, 8 have the following extra fields added:
 
 21. Search terms - words searched - applies only to defined search sites
 
-22. Extension combination field - more can be found on this field at [the notes in the v5.4 release](https://github.com/e2guardian/e2guardian/blob/v5.4.dev/notes/New_log_fields_in_log_format7-8.pdf)
+22. Extension combination field - more can be found on this field at [the notes in the v5.5 release](https://github.com/e2guardian/e2guardian/blob/v5.5/notes/New_log_fields_in_log_format7-8.pdf)
